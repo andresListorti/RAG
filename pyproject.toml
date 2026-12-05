@@ -29,7 +29,7 @@ select = ["E4", "E7", "E9", "F"]
 [dependency-groups]
 dev = [
     "bandit>=1.9.4",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "pip-audit>=2.10.1",
     "pytest>=9.2.0",
     "ruff>=0.17.5",
